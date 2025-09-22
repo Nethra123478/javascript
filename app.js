@@ -12,7 +12,7 @@ let msg ="likes apple";
 console.log(10=="10"); //===false
 
 // falsecy value undefined.null,null,NaN,emptystring
-if (NaN){
+if ("0"){
     console.log(true);
 }
 else{
@@ -31,3 +31,20 @@ else{
 //     }
 // }
 // data();
+
+
+//primitive datatype
+const string = "nethra";
+const number ="4.44";
+const boolean ="true";
+
+//non primitive
+//array
+const array =["orange","mango",10,"superman"];
+console.log(array.length);
+console.log(array.push(11));
+console.log(array);
+console.log(array.pop());
+console.log(array);
+const content = array.splice(1,3);
+console.log(array, content);
